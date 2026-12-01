@@ -1,6 +1,6 @@
 # Current Focus
 
-Last updated: 2026-11-25
+Last updated: 2026-12-01
 
 ## Reading
 
@@ -9,7 +9,7 @@ Last updated: 2026-11-25
 
 ## Building
 
-- TechStudyHubCore
+- Paused while M.Pharm is the priority
 
 ## Writing
 
@@ -26,6 +26,8 @@ How can patient counselling be redesigned to improve understanding?
 - Job 4: run the monthly profile audit before publishing #21
 - Add a skills list to profile.json (currently missing)
 - Job 5: publish #21, then job 3
+- Reconcile profile.json with the LinkedIn export (see INBOX.md, 2026-12-01)
+- Request the larger LinkedIn archive to recover the publication dates
 
 ## Parking Lot
 
