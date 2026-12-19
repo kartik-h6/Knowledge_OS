@@ -22,13 +22,18 @@ A gate is a checklist the next role refuses to pass without. This is what stops 
 **Output:** `docs/design/<feature>.md` containing
 - the user and their situation, in two sentences;
 - the flow, step by step, including the empty, loading, error and permission-denied states;
+- every step marked **rule** or **judgement**, with the automation that carries the rule steps;
 - what is explicitly out of scope;
 - the one metric that says it worked.
 
 **Gate to pass:** every state of the flow is named; a stranger could draw the screen from the
-description; the out-of-scope list is non-empty.
+description; the out-of-scope list is non-empty; every step is marked rule or judgement, and if no
+step is marked judgement the design says plainly that this needs no agent.
 
-**Refuses:** to start when the user, the flow or the success metric is unknown. It asks.
+**Refuses:** to start when the user, the flow or the success metric is unknown. It asks. It also
+refuses to hand an agent a step that is rule-based - that step gets automation.
+
+See `references/automation-before-agents.md` for the four tests behind that last rule.
 
 ---
 
