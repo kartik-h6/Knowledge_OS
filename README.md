@@ -125,7 +125,8 @@ Knowledge_OS/
 │   ├── paper-template.md
 │   ├── conference-template.md
 │   ├── project-template.md
-│   └── essay-template.md
+│   ├── essay-template.md
+│   └── interview-self-introduction.md
 ├── editorial_os/                     LinkedIn workflow skills and prompts (tooling)
 ├── capture/                          raw observations
 ├── research/                         papers and evidence
